@@ -1,0 +1,8 @@
+# Task: CLI binary
+
+Implement the stormflow-cli crate. Create main.rs with clap derive-based CLI: Cli struct with Command subcommand enum. Commands: Run (query_file, --checkpoint-interval, --channel-capacity), Submit (query_file, --server), Jobs (--server), Inspect (job_id, --server), Checkpoint (job_id, --server), Server (--http, --tcp). Run command: read SQL file, lex/parse/plan/build/execute locally, print results to stdout, exit codes 0/1/2. Submit/Jobs/Inspect/Checkpoint: HTTP client calls to server. Server command: start StormFlowServer. Create commands/mod.rs, commands/run.rs, commands/submit.rs, commands/jobs.rs, commands/inspect.rs, commands/checkpoint.rs with each command's implementation. Create output.rs: print_table (aligned columns), format_status (ANSI colors: green=running, red=failed, yellow=completed), format_dag (ASCII art). Include 10+ unit tests: argument parsing (5+), output formatting (5+).
+
+Target files: stormflow/crates/stormflow-cli/src/main.rs, stormflow/crates/stormflow-cli/src/commands/mod.rs, stormflow/crates/stormflow-cli/src/commands/run.rs, stormflow/crates/stormflow-cli/src/commands/submit.rs, stormflow/crates/stormflow-cli/src/commands/jobs.rs, stormflow/crates/stormflow-cli/src/commands/inspect.rs, stormflow/crates/stormflow-cli/src/commands/checkpoint.rs, stormflow/crates/stormflow-cli/src/output.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.

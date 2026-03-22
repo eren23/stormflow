@@ -1,0 +1,8 @@
+# Task: HTTP/TCP server and job manager
+
+Implement the stormflow-server crate. Create http_api.rs: axum-based REST API with routes POST /api/v1/submit, GET /api/v1/jobs, GET /api/v1/jobs/:id, POST /api/v1/jobs/:id/checkpoint, DELETE /api/v1/jobs/:id, GET /api/v1/health. Request/response types: SubmitRequest/Response, JobListResponse, JobSummary, JobDetailResponse, DagDescription, NodeDescription, JobMetrics, JobStatus enum. Create tcp_ingest.rs: TcpIngestServer with binary wire protocol (SF01 magic handshake, length-prefixed JSON event frames, periodic ack frames). Support multiple concurrent connections. Create wire.rs: wire format constants and parsing helpers. Create job_manager.rs: JobManager managing ManagedJob instances with submit (parse->plan->build->execute in background), list_jobs, get_job, checkpoint_job, cancel_job (graceful via End injection). Create job_state.rs: job state tracking types. Create lib.rs: StormFlowServer combining HTTP and TCP servers. Include 20+ unit tests: HTTP API routes (10+), TCP wire protocol parsing (5+), job lifecycle (5+).
+
+Target files: stormflow/crates/stormflow-server/src/lib.rs, stormflow/crates/stormflow-server/src/http_api.rs, stormflow/crates/stormflow-server/src/tcp_ingest.rs, stormflow/crates/stormflow-server/src/wire.rs, stormflow/crates/stormflow-server/src/job_manager.rs, stormflow/crates/stormflow-server/src/job_state.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.

@@ -1,0 +1,8 @@
+# Task: Windowing system
+
+Implement the stormflow-window crate with all window assigners, triggers, and watermark/late-data handling. Create tumbling.rs: TumblingWindowAssigner with O(1) assign_windows (window_id = event_time / size_ms) and get_window_bounds. Create sliding.rs: SlidingWindowAssigner with assign_windows returning ceil(size/slide) window IDs. Create session.rs: SessionWindowAssigner with HashMap-based session tracking, gap detection, session merging for overlapping ranges. Create pane.rs: Pane struct tracking window_id, element_count, event times, fire state. Create trigger.rs: OnWatermarkTrigger, OnCountTrigger, OnProcessingTimeTrigger, EarlyLateTrigger (for EMIT EARLY/LATE), CompositeTrigger (OR-combination). Create watermark.rs: WatermarkTracker with per-source watermarks and global minimum. Create late_data.rs: AllowedLatenessPolicy with is_late/is_within_lateness/is_too_late methods. Create evictor.rs stub. Create lib.rs re-exporting everything. Include 60+ unit tests: 15+ per window type, 10+ for triggers, 5+ for watermark tracker, 5+ for late data policy.
+
+Target files: stormflow/crates/stormflow-window/src/lib.rs, stormflow/crates/stormflow-window/src/tumbling.rs, stormflow/crates/stormflow-window/src/sliding.rs, stormflow/crates/stormflow-window/src/session.rs, stormflow/crates/stormflow-window/src/pane.rs, stormflow/crates/stormflow-window/src/trigger.rs, stormflow/crates/stormflow-window/src/evictor.rs, stormflow/crates/stormflow-window/src/watermark.rs, stormflow/crates/stormflow-window/src/late_data.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.

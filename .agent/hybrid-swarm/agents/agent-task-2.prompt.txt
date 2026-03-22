@@ -1,0 +1,8 @@
+# Task: Lexer and token types
+
+Implement the hand-written SQL lexer in stormflow-dsl. Create token.rs with TokenKind enum (~48 variants: literals, identifiers, 30+ keywords, operators, delimiters, Eof, Error), Span struct (start/end byte offsets, line, col), and Token struct. Create lexer.rs with Lexer struct that does single-pass character-by-character scanning. Requirements: SQL-style single-quoted strings with '' escape, duration literals (5s/30m/2h/1d), integer/float literals with underscore separators and scientific notation, case-insensitive keyword recognition preserving original case in lexeme, line comments (--), whitespace skipping, error recovery producing Error tokens, and full line/col/byte tracking. Include 40+ unit tests covering: all keyword recognition, integer/float/string/duration literals, all operators and delimiters, identifiers, comments, error tokens for unexpected characters, multi-token SQL statements, and span accuracy across multi-line input.
+
+Target files: stormflow/crates/stormflow-dsl/src/token.rs, stormflow/crates/stormflow-dsl/src/lexer.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.

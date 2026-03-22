@@ -1,0 +1,8 @@
+# Task: AST types and recursive-descent parser
+
+Implement the AST and parser in stormflow-dsl. Create ast.rs with all AST node types: Statement enum (CreateStream, CreateView, CreateFunction, Select), CreateStreamStmt, FieldDef, DataTypeAst, Property, CreateViewStmt, CreateFunctionStmt, SelectStmt, SelectItem, FromClause, JoinClause, JoinType, WindowClause (Tumble/Hop/Session), Duration, EmitClause, Expr enum (Column, Literal, BinaryOp, UnaryOp, FunctionCall, Cast, Case, IsNull, Between, Like, InList, Nested, Star), BinaryOperator, UnaryOperator, LiteralValue. All nodes carry Span. Create parser.rs with Parser struct implementing recursive-descent with Pratt-style precedence climbing for expressions. Parser API: new(tokens), parse() -> Result<Vec<Statement>>, parse_expression(). Expression precedence: OR < AND < NOT < comparison < addition (+,-,||) < multiplication (*,/,%) < unary < primary. Handle all grammar productions from the EBNF spec. Parser never panics — all errors are ParseError with line/col. Include 50+ unit tests: one per grammar production, expression precedence, nested expressions, multiple statements, error cases.
+
+Target files: stormflow/crates/stormflow-dsl/src/ast.rs, stormflow/crates/stormflow-dsl/src/parser.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.

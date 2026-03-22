@@ -1,0 +1,15 @@
+[package]
+name = "stormflow-engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+stormflow-core = { path = "../stormflow-core" }
+stormflow-dsl = { path = "../stormflow-dsl" }
+stormflow-window = { path = "../stormflow-window" }
+stormflow-state = { path = "../stormflow-state" }
+crossbeam-channel = "0.5"
+tokio = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full"] }

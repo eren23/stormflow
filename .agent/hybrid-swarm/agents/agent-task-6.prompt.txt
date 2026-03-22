@@ -1,0 +1,8 @@
+# Task: State backend, WAL, and snapshot serialization
+
+Implement the stormflow-state crate's storage layer. Create memory.rs: InMemoryStateBackend with HashMap<String, BTreeMap<Vec<u8>, Vec<u8>>> stores implementing the StateBackend trait (get/set/delete/scan with prefix support/snapshot/restore/flush_wal/clear), with optional WAL integration where all set/delete mutations are written to WAL. Create wal.rs: WriteAheadLog with binary format (SeqNo u64 LE, OpType u8, KeyLen u32 LE, Key, ValLen u32 LE, Value, CRC32 u32 LE). Implement new, append_set, append_delete, append_barrier, flush, replay_from, truncate_before, verify_integrity with CRC32 checking using crc32fast. WalEntry and WalOp types. Create snapshot.rs: serialize_state and deserialize_state functions using bincode. Create lib.rs re-exporting. Include 25+ unit tests: state backend get/set/delete/scan/prefix scan (10+), WAL append/replay/CRC verification/truncation (10+), snapshot round-trip (5+), CRC corruption detection (3+).
+
+Target files: stormflow/crates/stormflow-state/src/lib.rs, stormflow/crates/stormflow-state/src/memory.rs, stormflow/crates/stormflow-state/src/wal.rs, stormflow/crates/stormflow-state/src/snapshot.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.

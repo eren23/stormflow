@@ -1,0 +1,21 @@
+[package]
+name = "stormflow-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "stormflow"
+path = "src/main.rs"
+
+[dependencies]
+stormflow-core = { path = "../stormflow-core" }
+stormflow-dsl = { path = "../stormflow-dsl" }
+stormflow-engine = { path = "../stormflow-engine" }
+stormflow-connectors = { path = "../stormflow-connectors" }
+stormflow-server = { path = "../stormflow-server" }
+clap = { workspace = true }
+tokio = { workspace = true }
+tokio-util = "0.7"
+serde = { workspace = true }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json"] }

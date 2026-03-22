@@ -1,0 +1,7 @@
+[package]
+name = "stormflow-dsl"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+stormflow-core = { path = "../stormflow-core" }

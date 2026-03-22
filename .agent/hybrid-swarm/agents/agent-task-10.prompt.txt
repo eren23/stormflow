@@ -1,0 +1,8 @@
+# Task: DAG execution engine
+
+Implement the execution runtime in stormflow-engine. Create physical_plan.rs: PhysicalPlanBuilder that converts LogicalPlan into ExecutionDag, instantiating concrete operators, sources, sinks, and wiring with channels. Create dag.rs: ExecutionDag struct (nodes: Vec<DagNode>, edges: Vec<DagEdge>, source_indices, sink_indices), DagNode (id, operator, state, name), DagEdge (from, to, channel). Create channel.rs: bounded MPSC channel using crossbeam-channel with ChannelMetrics (events_sent, events_received, backpressure_count as AtomicU64), ChannelSender and ChannelReceiver wrappers. Create executor.rs: DagExecutor with run() async method spawning one tokio task per operator node. Each task reads from input channels, calls operator.process(), sends results to output channels, handles Barrier events (snapshot + forward), handles End propagation. Multi-input operators use tokio::select! with BarrierAligner. Create backpressure.rs: BackpressureMonitor. Create lib.rs re-exporting. Include 23+ unit tests: DAG construction (5+), simple pipeline execution (10+), backpressure (3+), checkpoint during execution (5+).
+
+Target files: stormflow/crates/stormflow-engine/src/lib.rs, stormflow/crates/stormflow-engine/src/physical_plan.rs, stormflow/crates/stormflow-engine/src/dag.rs, stormflow/crates/stormflow-engine/src/executor.rs, stormflow/crates/stormflow-engine/src/channel.rs, stormflow/crates/stormflow-engine/src/backpressure.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.

@@ -1,0 +1,8 @@
+# Task: Checkpoint coordinator, barrier aligner, and recovery
+
+Implement the Chandy-Lamport checkpoint protocol in stormflow-state. Create checkpoint.rs: CheckpointCoordinator with initiate/ack/complete lifecycle, CheckpointMeta (Serialize/Deserialize with serde), checkpoint storage layout (checkpoint-{N}/meta.json, op-{id}.snap, source-offsets.json), old checkpoint cleanup respecting max_retained. Create barrier.rs: BarrierAligner for multi-input operators — tracks received barriers per input, buffers events from aligned channels while waiting for all barriers, releases buffered events when all inputs have received the barrier. Methods: new(num_inputs), process(input_idx, event) -> Vec<StreamEvent>, is_aligning(). Create recovery.rs: RecoveryManager with find_latest_checkpoint (scan checkpoint dir), restore_operators (deserialize snapshots), restore_source_offsets, recover (restore + WAL replay). Include 28+ unit tests: checkpoint protocol steps (10+), barrier alignment with 2-3 inputs (10+), recovery from checkpoint (5+), old checkpoint cleanup (3+).
+
+Target files: stormflow/crates/stormflow-state/src/checkpoint.rs, stormflow/crates/stormflow-state/src/barrier.rs, stormflow/crates/stormflow-state/src/recovery.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.

@@ -1,0 +1,779 @@
+{
+  "summary": {
+    "outcome": "completed",
+    "total_tasks": 13,
+    "completed_tasks": 13,
+    "failed_tasks": 0,
+    "skipped_tasks": 0,
+    "success_rate": 1.0,
+    "total_cost_usd": 0.0,
+    "total_duration_s": 5869.7
+  },
+  "decomposition": {
+    "score": 0.2,
+    "issues": [
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/lib.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/types.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/error.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/event.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/operator.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/window.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/state.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/source.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/sink.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/catalog.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/time.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-core/src/config.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-engine/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-window/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-state/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-server/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-1",
+        "message": "Target file 'stormflow/crates/stormflow-cli/Cargo.toml' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-2",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/token.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-2",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/lexer.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-3",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/ast.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-3",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/parser.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-4",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/type_checker.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-4",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/logical_plan.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-4",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/planner.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-4",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/optimizer.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-4",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/udf.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-4",
+        "message": "Target file 'stormflow/crates/stormflow-dsl/src/lib.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/lib.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/tumbling.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/sliding.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/session.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/pane.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/trigger.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/evictor.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/watermark.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-5",
+        "message": "Target file 'stormflow/crates/stormflow-window/src/late_data.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-6",
+        "message": "Target file 'stormflow/crates/stormflow-state/src/lib.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-6",
+        "message": "Target file 'stormflow/crates/stormflow-state/src/memory.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-6",
+        "message": "Target file 'stormflow/crates/stormflow-state/src/wal.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-6",
+        "message": "Target file 'stormflow/crates/stormflow-state/src/snapshot.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-7",
+        "message": "Target file 'stormflow/crates/stormflow-state/src/checkpoint.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-7",
+        "message": "Target file 'stormflow/crates/stormflow-state/src/barrier.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-7",
+        "message": "Target file 'stormflow/crates/stormflow-state/src/recovery.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/expression.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/aggregate_fn.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/operators/mod.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/operators/filter.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/operators/project.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/operators/flatmap.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/operators/aggregate.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/operators/join.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/operators/union_op.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-8",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/operators/watermark_gen.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/lib.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/serde_format.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sources/mod.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sources/file.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sources/stdin.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sources/tcp.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sources/http.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sinks/mod.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sinks/file.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sinks/stdout.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sinks/tcp.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-9",
+        "message": "Target file 'stormflow/crates/stormflow-connectors/src/sinks/http.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-10",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/lib.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-10",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/physical_plan.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-10",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/dag.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-10",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/executor.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-10",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/channel.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-10",
+        "message": "Target file 'stormflow/crates/stormflow-engine/src/backpressure.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-11",
+        "message": "Target file 'stormflow/crates/stormflow-server/src/lib.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-11",
+        "message": "Target file 'stormflow/crates/stormflow-server/src/http_api.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-11",
+        "message": "Target file 'stormflow/crates/stormflow-server/src/tcp_ingest.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-11",
+        "message": "Target file 'stormflow/crates/stormflow-server/src/wire.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-11",
+        "message": "Target file 'stormflow/crates/stormflow-server/src/job_manager.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-11",
+        "message": "Target file 'stormflow/crates/stormflow-server/src/job_state.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-12",
+        "message": "Target file 'stormflow/crates/stormflow-cli/src/main.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-12",
+        "message": "Target file 'stormflow/crates/stormflow-cli/src/commands/mod.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-12",
+        "message": "Target file 'stormflow/crates/stormflow-cli/src/commands/run.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-12",
+        "message": "Target file 'stormflow/crates/stormflow-cli/src/commands/submit.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-12",
+        "message": "Target file 'stormflow/crates/stormflow-cli/src/commands/jobs.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-12",
+        "message": "Target file 'stormflow/crates/stormflow-cli/src/commands/inspect.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-12",
+        "message": "Target file 'stormflow/crates/stormflow-cli/src/commands/checkpoint.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "info",
+        "category": "file_existence",
+        "task_id": "task-12",
+        "message": "Target file 'stormflow/crates/stormflow-cli/src/output.rs' does not exist (will be created)",
+        "suggestion": ""
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/tests/integration/end_to_end.rs' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/tests/integration/windowing_e2e.rs' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/tests/integration/checkpoint_recovery.rs' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/tests/integration/join_tests.rs' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/tests/integration/server_api.rs' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/tests/benchmarks/throughput.rs' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/tests/benchmarks/windowing_bench.rs' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/examples/clickstream_analytics.sql' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/examples/fraud_detection.sql' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/examples/iot_aggregation.sql' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/examples/session_analysis.sql' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/examples/join_enrichment.sql' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "file_existence",
+        "task_id": "task-13",
+        "message": "Target file 'stormflow/README.md' does not exist",
+        "suggestion": "Verify the file path or change task_kind to 'implement'"
+      },
+      {
+        "severity": "warning",
+        "category": "granularity",
+        "task_id": "task-1",
+        "message": "Task targets 21 files (may be too broad)",
+        "suggestion": "Consider splitting into smaller tasks"
+      },
+      {
+        "severity": "warning",
+        "category": "granularity",
+        "task_id": "task-9",
+        "message": "Task targets 12 files (may be too broad)",
+        "suggestion": "Consider splitting into smaller tasks"
+      },
+      {
+        "severity": "warning",
+        "category": "granularity",
+        "task_id": "task-13",
+        "message": "Task targets 13 files (may be too broad)",
+        "suggestion": "Consider splitting into smaller tasks"
+      }
+    ]
+  },
+  "execution": {
+    "critical_path": [
+      "task-1",
+      "task-2",
+      "task-3",
+      "task-4",
+      "task-10",
+      "task-11",
+      "task-12",
+      "task-13"
+    ],
+    "critical_path_duration_s": 0.0,
+    "parallel_efficiency": 0.5
+  },
+  "failures": {
+    "root_causes": [],
+    "poison_tasks": [],
+    "total_wasted_cost": 0
+  },
+  "robustness": {
+    "rate_limit_events": 0,
+    "concurrency_adjustments": 4,
+    "budget_warnings": 0
+  },
+  "recommendations": [
+    "Low decomposition quality \u2014 review task granularity and dependency edges"
+  ]
+}

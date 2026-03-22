@@ -1,0 +1,88 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/stormflow-core",
+    "crates/stormflow-dsl",
+    "crates/stormflow-engine",
+    "crates/stormflow-window",
+    "crates/stormflow-state",
+    "crates/stormflow-connectors",
+    "crates/stormflow-server",
+    "crates/stormflow-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+thiserror = "2"
+async-trait = "0.1"
+
+# ---------------------------------------------------------------------------
+# Workspace-level package for integration tests and benchmarks
+# ---------------------------------------------------------------------------
+
+[package]
+name = "stormflow"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+stormflow-core = { path = "crates/stormflow-core" }
+stormflow-dsl = { path = "crates/stormflow-dsl" }
+stormflow-engine = { path = "crates/stormflow-engine" }
+stormflow-window = { path = "crates/stormflow-window" }
+stormflow-state = { path = "crates/stormflow-state" }
+stormflow-connectors = { path = "crates/stormflow-connectors" }
+stormflow-server = { path = "crates/stormflow-server" }
+tokio = { workspace = true }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
+criterion = { version = "0.5", features = ["html_reports"] }
+axum = "0.7"
+tower = { version = "0.5", features = ["util"] }
+
+# ---------------------------------------------------------------------------
+# Integration tests
+# ---------------------------------------------------------------------------
+
+[[test]]
+name = "end_to_end"
+path = "tests/integration/end_to_end.rs"
+
+[[test]]
+name = "windowing_e2e"
+path = "tests/integration/windowing_e2e.rs"
+
+[[test]]
+name = "checkpoint_recovery"
+path = "tests/integration/checkpoint_recovery.rs"
+
+[[test]]
+name = "join_tests"
+path = "tests/integration/join_tests.rs"
+
+[[test]]
+name = "server_api"
+path = "tests/integration/server_api.rs"
+harness = true
+
+# ---------------------------------------------------------------------------
+# Benchmarks
+# ---------------------------------------------------------------------------
+
+[[bench]]
+name = "throughput"
+path = "tests/benchmarks/throughput.rs"
+harness = false
+
+[[bench]]
+name = "windowing_bench"
+path = "tests/benchmarks/windowing_bench.rs"
+harness = false

@@ -1,0 +1,35 @@
+{
+  "task_id": "task-13",
+  "title": "Integration tests, examples, and benchmarks",
+  "description": "Create all integration tests, example SQL files, and benchmarks. Create tests/integration/end_to_end.rs (10+ tests: simple filter, projection, group by aggregate, multi-statement, having, case expression, nested expressions, null handling, distinct count, between and like \u2014 each test does full SQL->parse->plan->execute with file source/sink using tempfile). Create tests/integration/windowing_e2e.rs (10+ tests: tumbling 5min, sliding 1h/5m, session gap, session merge, late data within/beyond lateness, emit early, emit final, watermark progression, multiple group keys). Create tests/integration/checkpoint_recovery.rs (5+ tests: checkpoint creates files, recovery from checkpoint, windowed state checkpoint, WAL replay, old checkpoint cleanup). Create tests/integration/join_tests.rs (5+ tests: inner windowed join, left join null fill, lookup join, join with filter, self join). Create tests/integration/server_api.rs (5+ tests: submit+list, inspect, cancel, manual checkpoint, invalid SQL). Create tests/benchmarks/throughput.rs and windowing_bench.rs using criterion. Create all 5 example SQL files: examples/clickstream_analytics.sql, fraud_detection.sql, iot_aggregation.sql, session_analysis.sql, join_enrichment.sql. Create README.md documenting the project.",
+  "status": "done",
+  "task_kind": "integrate",
+  "role_hint": "impl",
+  "deps": [
+    "task-12"
+  ],
+  "target_files": [
+    "stormflow/tests/integration/end_to_end.rs",
+    "stormflow/tests/integration/windowing_e2e.rs",
+    "stormflow/tests/integration/checkpoint_recovery.rs",
+    "stormflow/tests/integration/join_tests.rs",
+    "stormflow/tests/integration/server_api.rs",
+    "stormflow/tests/benchmarks/throughput.rs",
+    "stormflow/tests/benchmarks/windowing_bench.rs",
+    "stormflow/examples/clickstream_analytics.sql",
+    "stormflow/examples/fraud_detection.sql",
+    "stormflow/examples/iot_aggregation.sql",
+    "stormflow/examples/session_analysis.sql",
+    "stormflow/examples/join_enrichment.sql",
+    "stormflow/README.md"
+  ],
+  "read_files": [],
+  "files_modified": [],
+  "result_summary": "{\"type\":\"system\",\"subtype\":\"hook_started\",\"hook_id\":\"ddfb80ee-b01c-4478-8992-a7034da7a47e\",\"hook_name\":\"SessionStart:startup\",\"hook_event\":\"SessionStart\",\"uuid\":\"ffd04277-389b-46e8-b0bf-a129caf2313f\",\"session_id\":\"1a1fc426-c1c3-46f3-9255-049d5fe999f3\"}\n{\"type\":\"system\",\"subtype\":\"hook_response\",\"hook_id\":\"ddfb80ee-b01c-4478-8992-a7034da7a47e\",\"hook_name\":\"SessionStart:startup\",\"hook_event\":\"SessionStart\",\"output\":\"{\\n  \\\"hookSpecificOutput\\\": {\\n    \\\"hookEventName\\\": \\\"SessionStart\\\",\\n    \\\"additionalContext\\\": \\\"<EXTREMELY_IMPORTANT>\\\\nYou have superpowers.\\\\n\\\\n**Below is the full content of your 'superpowers:using-superpowers' skill - your introduction to using skills. For all other skills, use the 'Skill' tool:**\\\\n\\\\n---\\\\nname: using-superpowers\\\\ndescription: Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions\\\\n---\\\\n\\\\n<SUBAGENT-STOP>\\\\nIf you were dispatched as a subagent to execute a specific task, skip this skill.\\\\n</SUBAGENT-STOP>\\\\n\\\\n<EXTREMELY-IMPORTANT>\\\\nIf you think there is even a 1% chance a skill might apply to what you are doing, you ABSOLUTELY MUST invoke the skill.\\\\n\\\\nIF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE. YOU MUST USE IT.\\\\n\\\\nThis is not negotiable. This is not optional. You cannot rationalize your way out of this.\\\\n</EXTREMELY-IMPORTANT>\\\\n\\\\n## Instruction Priority\\\\n\\\\nSuperpowers skills override default system prompt behavior, but **user instructions always take precedence**:\\\\n\\\\n1. **User's explicit instructions** (CLAUDE.md, GEMINI.md, AGENTS.md, direct requests) \u2014 highest priority\\\\n2. **Superpowers skills** \u2014 override default system behavior where they conflict\\\\n3. **Default system prompt** \u2014 lowest priority\\\\n\\\\nIf CLAUDE.md, GEMINI.md, or AGENTS.md says \\\\\\\"don't use TDD\\\\\\\" and a skill says \\\\\\\"always use TDD,\\\\\\\" follow the user's instructions. The user is in control.\\\\n\\\\n## How to Access Skills\\\\n\\\\n**In Claude Code:** Use the `Skill` tool. When you invoke a skill, its content is loaded and presented to you\u2014follow it directly. Never use the Read tool on skill files.\\\\n\\\\n**In Gemini CLI:** Skills activate via the `activate_skill` tool. Gemini loads skill metadata at session start and activates the full content on demand.\\\\n\\\\n**In other environments:** Check your platform's documentation for how skills are loaded.\\\\n\\\\n## Platform Adaptation\\\\n\\\\nSkills use Claude Code tool names. Non-CC platforms: see `references/codex-tools.md` (Codex) for tool equivalents. Gemini CLI users get the tool mapping loaded automatically via GEMINI.md.\\\\n\\\\n# Using Skills\\\\n\\\\n## The Rule\\\\n\\\\n**Invoke relevant or requested skills BEFORE any response or action.** Even a 1% chance a skill might apply means that you should invoke the skill to check. If an invoked skill turns out to be wrong for the situation, you don't need to use it.\\\\n\\\\n```dot\\\\ndigraph skill_flow {\\\\n    \\\\\\\"User message received\\\\\\\" [shape=doublecircle];\\\\n    \\\\\\\"About to EnterPlanMode?\\\\\\\" [shape=doublecircle];\\\\n    \\\\\\\"Already brainstormed?\\\\\\\" [shape=diamond];\\\\n    \\\\\\\"Invoke brainstorming skill\\\\\\\" [shape=box];\\\\n    \\\\\\\"Might any skill apply?\\\\\\\" [shape=diamond];\\\\n    \\\\\\\"Invoke Skill tool\\\\\\\" [shape=box];\\\\n    \\\\\\\"Announce: 'Using [skill] to [purpose]'\\\\\\\" [shape=box];\\\\n    \\\\\\\"Has checklist?\\\\\\\" [shape=diamond];\\\\n    \\\\\\\"Create TodoWrite todo per item\\\\\\\" [shape=box];\\\\n    \\\\\\\"Follow skill exactly\\\\\\\" [shape=box];\\\\n    \\\\\\\"Respond (including clarifications)\\\\\\\" [shape=doublecircle];\\\\n\\\\n    \\\\\\\"About to EnterPlanMode?\\\\\\\" -> \\\\\\\"Already brainstormed?\\\\\\\";\\\\n    \\\\\\\"Already brainstormed?\\\\\\\" -> \\\\\\\"Invoke brainstorming skill\\\\\\\" [label=\\\\\\\"no\\\\\\\"];\\\\n    \\\\\\\"Already brainstormed?\\\\\\\" -> \\\\\\\"Might any skill apply?\\\\\\\" [label=\\\\\\\"yes\\\\\\\"];\\\\n    \\\\\\\"Invoke brainstorming skill\\\\\\\" -> \\\\\\\"Might any skill apply?\\\\\\\";\\\\n\\\\n    \\\\\\\"User message received\\\\\\\" -> \\\\\\\"Might any skill apply?\\\\\\\";\\\\n ",
+  "symbol_scope": [],
+  "tokens_used": 33999,
+  "cost_usd": 0.0,
+  "attempt_count": 0,
+  "attempt_history": [],
+  "has_diff": false
+}

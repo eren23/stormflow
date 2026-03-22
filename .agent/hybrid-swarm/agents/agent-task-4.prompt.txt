@@ -1,0 +1,8 @@
+# Task: Type checker, logical planner, and optimizer
+
+Implement type checking, logical planning, and query optimization in stormflow-dsl. Create type_checker.rs: TypeChecker struct with check_select and check_create_stream methods that resolve column references against catalog schemas, infer expression types, validate aggregate usage with GROUP BY, enforce JOIN/WHERE/HAVING must produce Bool, validate CAST compatibility, validate LIKE/BETWEEN/IN operand types. Create logical_plan.rs with LogicalPlan enum (Scan, Filter, Project, Aggregate, Join, Union, Sink) and AggregateExpr. Create planner.rs with Planner struct that transforms AST statements into LogicalPlan trees, processing CREATE STREAM/VIEW to register in catalog before SELECT references. Create optimizer.rs with Optimizer::optimize implementing 4 rules in order: predicate pushdown (below Project/into Join), constant folding, redundant projection elimination, filter merging. Create udf.rs for UDF registration. Create stormflow-dsl/src/lib.rs re-exporting the public API. Include 35+ unit tests: type errors (10+), plan shapes (10+), optimizer transformations (10+ covering each rule), UDF resolution (5+).
+
+Target files: stormflow/crates/stormflow-dsl/src/type_checker.rs, stormflow/crates/stormflow-dsl/src/logical_plan.rs, stormflow/crates/stormflow-dsl/src/planner.rs, stormflow/crates/stormflow-dsl/src/optimizer.rs, stormflow/crates/stormflow-dsl/src/udf.rs, stormflow/crates/stormflow-dsl/src/lib.rs
+
+## Context from Previous Runs
+No relevant learnings found for this project.
